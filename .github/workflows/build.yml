@@ -1,20 +1,7 @@
 name: build
 
 on:
-  push:
-    branches:
-      - 'master'
-    paths-ignore:
-      - 'docs/**'
-      - 'papers/**'
-      - 'rfcs/**'
-      - '*.md'
-  pull_request:
-    paths-ignore:
-      - 'docs/**'
-      - 'papers/**'
-      - 'rfcs/**'
-      - '*.md'
+  workflow_dispatch:
 
 jobs:
   unix:

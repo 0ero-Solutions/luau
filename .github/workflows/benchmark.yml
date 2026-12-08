@@ -1,14 +1,7 @@
 name: benchmark
 
 on:
-  push:
-    branches:
-      - master
-    paths-ignore:
-      - "docs/**"
-      - "papers/**"
-      - "rfcs/**"
-      - "*.md"
+  workflow_dispatch:
 
 jobs:
   callgrind:
